@@ -23,3 +23,10 @@ snapshots/
 projects/*
 !projects/README.md
 dist/
+
+# Multi-image alt text runs: config and client data stay local.
+scripts/multi_image_alt/config.sh
+scripts/multi_image_alt/binaries/
+scripts/multi_image_alt/captions.json
+scripts/multi_image_alt/report.md
+scripts/multi_image_alt/report.csv
