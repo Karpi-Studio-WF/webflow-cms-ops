@@ -41,6 +41,8 @@ The key idea: an image in a Multi-image field is **a reference, not a file.** We
 
 ## 4. Setup (one-time)
 
+Ready-made copies of these scripts are in `scripts/multi_image_alt/`, in a variant that loads captions from `captions.json` instead of calling the Anthropic API.
+
 ```bash
 pip3 install certifi anthropic
 mkdir -p ~/wf-alt-text && cd ~/wf-alt-text     # scripts + gallery.db live here

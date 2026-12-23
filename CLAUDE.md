@@ -53,6 +53,7 @@ scripts/
   snapshot_collections.py    # Read-only snapshot of CMS collections into SQLite (CLI)
   audit_glossary.py          # Offline glossary audit on a snapshot DB (CLI)
   glossary_schema.py         # DefinedTerm/FAQPage JSON-LD (library, repair transform, DefinedTermSet CLI)
+  multi_image_alt/           # Runnable scripts for multi-image-alt-text.md (copy to a private folder, then run)
   build_skill.py             # Zip tracked files + private projects/ into dist/webflow-cms-ops.skill
 projects/                    # Per-site positions.md folders; gitignored except README.md, never commit them
 examples/
